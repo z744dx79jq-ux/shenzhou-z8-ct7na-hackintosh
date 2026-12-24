@@ -8,7 +8,7 @@
 
 - 机型：神舟 Z8-CT7NA（主板 NH5x_7xRCx,RDx）
 - CPU：Intel i7-9750H
-- 核显：UHD Graphics 630；独显 RTX 2060（macOS 下禁用）
+- 核显：UHD Graphics 630；独显 RTX 2060（NullMoth/1401 驱动，已成功）
 - 仿冒机型：MacBookPro16,1
 - 系统：macOS 15.8.3 + Windows 11 双系统
 - BIOS：1.07.12（保持此版；网传 1.07.13 为 RAx 主板包，跨刷有变砖风险，不要刷）
@@ -39,3 +39,7 @@
 ## 说明
 
 本仓库为个人折腾记录，不保证适用于其他机器。刷 BIOS、改 EFI 前请自行备份。
+
+## 其他已解决
+- 键盘背光灯：已驱动
+- 风扇控制：已解决
